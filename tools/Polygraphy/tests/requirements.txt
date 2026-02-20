@@ -6,7 +6,7 @@ onnx==1.14.0
 onnxconverter_common==1.12.2
 onnxmltools==1.11.1
 onnxruntime==1.15.0
-protobuf==3.20.3
+protobuf==5.29.6
 pytest
 pytest-console-scripts
 pytest-virtualenv
