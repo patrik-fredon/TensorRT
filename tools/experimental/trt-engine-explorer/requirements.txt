@@ -1,6 +1,6 @@
 # Packages required for core functionality.
 protobuf
-onnx==1.15.0
+onnx==1.21.0rc1
 pandas==2.2.1
 pytest
 graphviz
