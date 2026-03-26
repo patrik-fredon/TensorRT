@@ -3,9 +3,9 @@ cuda-python==12.5.0; python_version >= "3.11"
 pywin32; platform_system == "Windows"
 numpy==1.24.4; python_version <= "3.10"
 numpy==1.26.4; python_version >= "3.11"
-onnx==1.16.0
+onnx==1.21.0rc1
 Pillow>=10.0.0
-protobuf==3.20.3
+protobuf==5.29.6
 pyyaml==6.0.1
-requests==2.32.2
+requests==2.33.0
 tqdm==4.66.4

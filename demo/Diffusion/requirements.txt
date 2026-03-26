@@ -5,7 +5,7 @@ diffusers==0.26.3
 ftfy
 matplotlib
 nvtx
-onnx==1.15.0
+onnx==1.21.0rc1
 onnxruntime==1.16.3
 opencv-python==4.8.0.74
 scipy
