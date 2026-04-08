@@ -5,11 +5,11 @@ diffusers==0.26.3
 ftfy
 matplotlib
 nvtx
-onnx==1.15.0
+onnx==1.21.0
 onnxruntime==1.16.3
 opencv-python==4.8.0.74
 scipy
-transformers==4.36.2
+transformers==5.0.0rc3
 --extra-index-url https://pypi.nvidia.com
 nvidia-modelopt==0.11.2
 onnx-graphsurgeon
